@@ -1,0 +1,8 @@
+# Home lab uses spectr 6
+
+# Clone the InkyPi repository
+git clone https://github.com/fatihak/InkyPi.git
+cd InkyPi
+
+# For the 7.3-inch Spectra 6 (E6) panel:
+sudo bash install/install.sh -W epd7in3f
